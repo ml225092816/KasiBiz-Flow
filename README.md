@@ -74,7 +74,7 @@ To work on the Android application:
 4. Allow Android Studio to install or synchronise the required Gradle dependencies.
 5. Run the application on an Android emulator or a compatible Android device.
 
-Replace `YOUR-GITHUB-USERNAME` with your GitHub username. The project setup instructions will be updated when the initial Android Studio project is committed.
+The project setup instructions will be updated when the initial Android Studio project is committed.
 
 ## Development roadmap
 
